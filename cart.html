@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cart & Payment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🛒 Cart & Payment</h1>
+<nav id="navbar">
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="feedback.html">Feedback</a>
+<a href="about.html">About</a>
+<span id="authLinks">
+<a href="login.html" id="loginLink">Login</a>
+<a href="register.html" id="registerLink">Register</a>
+</span>
+<a href="#" id="logoutLink" onclick="logoutUser()" style="display:none;">Logout</a>
+</nav>
+</header>
+
+<div class="container">
+
+<h2>Your Cart</h2>
+<ul id="cartItems"></ul>
+<h3>Total ₹<span id="cartTotal">0</span></h3>
+
+<button onclick="showPayment()">Proceed to Checkout</button>
+
+<div id="paymentSection" class="hidden">
+<h3>Select Payment Method</h3>
+<label><input type="radio" checked> Cash</label><br>
+<label><input type="radio"> UPI</label><br>
+<label><input type="radio"> Card</label><br><br>
+
+<button onclick="processPayment()">Pay Now</button>
+<div id="loader" class="loader hidden"></div>
+</div>
+
+<div id="receipt" class="hidden">
+<h2>🧾 Receipt</h2>
+<ul id="receiptItems"></ul>
+<h3>Total Paid ₹<span id="receiptTotal">0</span></h3>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

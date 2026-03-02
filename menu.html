@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🍽 Menu</h1>
+<nav id="navbar">
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="feedback.html">Feedback</a>
+<a href="about.html">About</a>
+<span id="authLinks">
+<a href="login.html" id="loginLink">Login</a>
+<a href="register.html" id="registerLink">Register</a>
+</span>
+<a href="#" id="logoutLink" onclick="logoutUser()" style="display:none;">Logout</a>
+</nav>
+</header>
+
+<div class="menu">
+
+<div class="menu">
+
+<div class="item">
+<h3>🍕 Margherita Pizza</h3>
+<p>₹199</p>
+<button onclick="addToCart('Margherita Pizza',199)">Add</button>
+</div>
+
+<div class="item">
+<h3>🍔 Chicken Burger</h3>
+<p>₹179</p>
+<button onclick="addToCart('Chicken Burger',179)">Add</button>
+</div>
+
+<div class="item">
+<h3>🍟 French Fries</h3>
+<p>₹99</p>
+<button onclick="addToCart('French Fries',99)">Add</button>
+</div>
+
+<div class="item">
+<h3>🥤 Cold Drink</h3>
+<p>₹49</p>
+<button onclick="addToCart('Cold Drink',49)">Add</button>
+</div>
+
+<div class="item">
+<h3>🍛 Paneer Butter Masala</h3>
+<p>₹229</p>
+<button onclick="addToCart('Paneer Butter Masala',229)">Add</button>
+</div>
+
+<div class="item">
+<h3>🍨 Ice Cream</h3>
+<p>₹89</p>
+<button onclick="addToCart('Ice Cream',89)">Add</button>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
